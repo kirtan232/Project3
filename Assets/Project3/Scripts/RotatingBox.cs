@@ -18,7 +18,13 @@ public class RotatingBox : MonoBehaviour
     void OnTriggerEnter(Collider other)
     {
         PlayerController pc = other.GetComponent<PlayerController>();
-        if (pc != null)
-            pc.Die(new Damageable.DamageMessage());   // plays EllenDeath, then respawns at the checkpoint
+        if (pc == null) return;
+
+        // Ellen is invulnerable while dying/respawning (set by PlayerController.Die / RespawnFinished).
+        // Without this guard, Die() would re-trigger every time she overlaps the box and the death animation never finishes.
+        Damageable dmg = pc.GetComponent<Damageable>();
+        if (dmg != null && dmg.isInvulnerable) return;
+
+        pc.Die(new Damageable.DamageMessage());   // plays EllenDeath, then respawns at the checkpoint
     }
 }

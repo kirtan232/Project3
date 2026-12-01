@@ -982,13 +982,13 @@ PlayerSettings:
   qnxGraphicConfPath: 
   apiCompatibilityLevel: 6
   captureStartupLogs: {}
-  activeInputHandler: 0
+  activeInputHandler: 2
   windowsGamepadBackendHint: 0
   enableDirectStorage: 0
   cloudProjectId: 961746cd-f036-4196-b1b9-509b2a941b52
   framebufferDepthMemorylessMode: 0
   qualitySettingsNames: []
-  projectName: Platformer3DClient
+  projectName: Project3
   organizationId: kirtanpatelcom744
   cloudEnabled: 0
   legacyClampBlendShapeWeights: 1

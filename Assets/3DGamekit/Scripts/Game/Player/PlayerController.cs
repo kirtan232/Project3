@@ -600,8 +600,12 @@ namespace Gamekit3D
             // If there is a checkpoint, move Ellen to it.
             if (m_CurrentCheckpoint != null)
             {
+                // Project 3: a CharacterController overrides transform.position changes made while it is enabled
+                // (Physics.autoSyncTransforms is off in newer Unity), so disable it while teleporting.
+                m_CharCtrl.enabled = false;
                 transform.position = m_CurrentCheckpoint.transform.position;
                 transform.rotation = m_CurrentCheckpoint.transform.rotation;
+                m_CharCtrl.enabled = true;
             }
             else
             {
