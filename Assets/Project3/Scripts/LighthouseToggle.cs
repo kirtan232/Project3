@@ -1,8 +1,8 @@
 using UnityEngine;
 using Gamekit3D;
 
-// Lighthouse: the spotlight pivot spins continuously. Ellen touching the tower toggles light + rotation.
-public class Lighthouse : MonoBehaviour
+// LighthouseToggle: the spotlight pivot spins continuously. Ellen touching the tower toggles light + rotation.
+public class LighthouseToggle : MonoBehaviour
 {
     public Transform lightPivot;       // parent of the Spot Light; rotated around Y
     public Light spotLight;
