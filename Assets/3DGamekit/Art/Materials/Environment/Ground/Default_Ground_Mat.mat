@@ -21,8 +21,7 @@ Material:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: Default_Ground_Mat
-  m_Shader: {fileID: -6465566751694194690, guid: 2ef8ea8e19efb4665ac28c4c0d1a87a1,
-    type: 3}
+  m_Shader: {fileID: -6465566751694194690, guid: 2ef8ea8e19efb4665ac28c4c0d1a87a1, type: 3}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
   m_ValidKeywords: []

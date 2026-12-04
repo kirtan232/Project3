@@ -38,9 +38,14 @@ namespace Gamekit3D
 
         void Toggle(bool qualitySettingMet)
         {
+            if (targets == null)
+                return;
+
             for (int i = 0; i < targets.Length; ++i)
             {
-                targets[i].enabled = qualitySettingMet;
+                // Project 3: a target can be missing (e.g. the removed MirrorReflection on the water); skip it instead of throwing.
+                if (targets[i] != null)
+                    targets[i].enabled = qualitySettingMet;
             }
         }
     }
